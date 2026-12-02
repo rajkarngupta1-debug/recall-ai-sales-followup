@@ -1,0 +1,13 @@
+counselor,lead_id,course_track,lead_status,buy_probability,priority_tier,sla_status,hours_pending,detected_signals,recommended_action
+Counselor A,LD-4903,NEET Dropper,Hot,0.785,HOT,Overdue,5.2,Fee / EMI asked · Parent involved · Near-term urgency,Call 1st: send EMI / scholarship payment link
+Counselor A,LD-4821,JEE Main 2027,Hot,0.609,WARM,Pending,1.5,Fee / EMI asked · Parent involved · Demo interest,Send demo class link; follow up within 24h
+Counselor A,LD-4712,JEE Lakshya,Warm,0.345,WARM,Pending,2.0,Demo interest,Keep in Warm nurture; confirm timeline before priority dial
+Counselor A,LD-4655,NEET Arjuna,Warm,0.28,WARM,Pending,3.0,Parent involved,Keep in Warm nurture; confirm timeline before priority dial
+Counselor B,LD-4618,NEET Dropper,Hot,0.819,HOT,Overdue,4.8,Fee / EMI asked · Parent involved · Near-term urgency,Call 1st: send EMI / scholarship payment link
+Counselor B,LD-4690,JEE Main 2027,Warm,0.803,HOT,Pending,1.2,Fee / EMI asked · Parent involved · Demo interest · Near-term urgency,Call 1st: share EMI plan & demo slot today
+Counselor B,LD-4789,JEE Lakshya,Warm,0.267,WARM,Overdue,6.1,Fee / EMI asked · Deferred / hesitant,Keep in Warm nurture; confirm timeline before priority dial
+Counselor B,LD-4744,Foundation Class 10,Hot,0.152,WARM,Pending,2.5,Deferred / hesitant,Keep in Warm nurture; confirm timeline before priority dial
+Counselor C,LD-4810,JEE Main 2027,Hot,0.796,HOT,Pending,0.8,Fee / EMI asked · Parent involved · Near-term urgency,Call 1st: send EMI / scholarship payment link
+Counselor C,LD-4832,NEET Arjuna,Warm,0.476,WARM,Pending,1.9,Fee / EMI asked · Parent involved,Schedule callback when parent is available
+Counselor C,LD-4855,NEET Dropper,Warm,0.47,WARM,Pending,2.7,Demo interest · Near-term urgency · Deferred / hesitant,Send demo class link; follow up within 24h
+Counselor C,LD-4888,Foundation Class 10,Warm,0.154,WARM,Pending,3.4,Parent involved · Deferred / hesitant,Keep in Warm nurture; confirm timeline before priority dial

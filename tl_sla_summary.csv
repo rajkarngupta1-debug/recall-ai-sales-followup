@@ -1,0 +1,4 @@
+counselor,total_hot_warm,predicted_hot,overdue_leads,overdue_hot
+Counselor A,4,1,1,1
+Counselor B,4,2,2,1
+Counselor C,4,1,0,0

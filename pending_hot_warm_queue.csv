@@ -1,0 +1,13 @@
+lead_id,counselor,lead_status,course_track,call_duration_sec,talk_ratio_student,sla_status,hours_pending,transcript
+LD-4821,Counselor A,Hot,JEE Main 2027,410,0.54,Pending,1.5,Counsellor: Which exam? Student: JEE Main 2027. Papa wants to know the fee — is EMI available? Can I join a demo class this week? Call 9876543210.
+LD-4903,Counselor A,Hot,NEET Dropper,365,0.49,Overdue,5.2,"Counsellor: Scholarship test is Friday. Student: Father is ready to enroll today, comparing with local coaching. Send EMI link and faculty brief."
+LD-4712,Counselor A,Warm,JEE Lakshya,195,0.36,Pending,2.0,"Counsellor: Demo class? Student: Haan demo link bhej dijiye, timing clear nahi hai abhi, dekh kar batata hoon."
+LD-4655,Counselor A,Warm,NEET Arjuna,150,0.31,Pending,3.0,"Counsellor: Parents se baat hui? Student: Papa travel kar rahe hain Monday tak, unke aane par decide karenge."
+LD-4618,Counselor B,Hot,NEET Dropper,440,0.58,Overdue,4.8,"Counsellor: Batch starts Monday. Student: Mummy ne bola hai aaj seat confirm kar lo, please share installment link and fee receipt details."
+LD-4690,Counselor B,Warm,JEE Main 2027,290,0.45,Pending,1.2,"Counsellor: Demo kaisi lagi? Student: Loved the demo class, papa se fee aur EMI discuss karke sham 6 baje confirm karunga."
+LD-4744,Counselor B,Hot,Foundation Class 10,120,0.25,Pending,2.5,"Counsellor: Kab join karna hai? Student: Abhi sirf options explore kar raha hoon, boards ke baad dekhenge, koi jaldi nahi hai."
+LD-4789,Counselor B,Warm,JEE Lakshya,135,0.28,Overdue,6.1,"Counsellor: Any doubt? Student: Fee thoda zyada lag raha hai, I will think about it and let you know next week."
+LD-4810,Counselor C,Hot,JEE Main 2027,390,0.52,Pending,0.8,"Counsellor: Timing okay? Student: Evening batch fits perfectly, parents ready to pay first installment tomorrow. Share payment link on test.user@example.com."
+LD-4832,Counselor C,Warm,NEET Arjuna,260,0.44,Pending,1.9,Counsellor: Scholarship test? Student: Yes I want to take the scholarship test this weekend and check EMI plan with father.
+LD-4855,Counselor C,Warm,NEET Dropper,160,0.3,Pending,2.7,"Counsellor: Demo link bhej doon? Student: Haan bhej do, time mila toh dekh lunga, abhi confirm nahi hai."
+LD-4888,Counselor C,Warm,Foundation Class 10,110,0.22,Pending,3.4,"Counsellor: Admission timeline? Student: Abhi soch raha hoon, papa se puchna padega next week."

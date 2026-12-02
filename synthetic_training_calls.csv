@@ -1,0 +1,241 @@
+lead_id,lead_status,course_track,call_duration_sec,talk_ratio_student,transcript,purchased
+SYN-1001,Hot,JEE Main 2027,281,0.56,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1002,Hot,Foundation Class 10,257,0.43,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1003,Warm,JEE Main 2027,215,0.25,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1004,Warm,NEET Dropper,120,0.41,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1005,Warm,JEE Main 2027,519,0.44,"Counsellor: JEE Main 2027 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1006,Warm,NEET Arjuna,140,0.38,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1007,Warm,JEE Lakshya,123,0.37,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1008,Warm,NEET Dropper,227,0.38,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1009,Hot,JEE Lakshya,246,0.53,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1010,Hot,NEET Dropper,537,0.55,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1011,Warm,JEE Lakshya,73,0.37,"Counsellor: JEE Lakshya ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1012,Hot,JEE Main 2027,465,0.47,"Counsellor: JEE Main 2027 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",0
+SYN-1013,Hot,NEET Arjuna,497,0.51,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1014,Warm,NEET Arjuna,100,0.3,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,1
+SYN-1015,Warm,JEE Main 2027,239,0.28,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",1
+SYN-1016,Warm,NEET Arjuna,206,0.39,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,1
+SYN-1017,Hot,JEE Main 2027,152,0.21,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1018,Warm,NEET Arjuna,301,0.5,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1019,Warm,JEE Lakshya,106,0.31,"Counsellor: Kaunsa batch dekh rahe hain? Student: JEE Lakshya, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1020,Warm,Foundation Class 10,93,0.4,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1021,Warm,JEE Lakshya,250,0.4,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe JEE Lakshya batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1022,Warm,JEE Main 2027,186,0.41,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1023,Hot,Foundation Class 10,203,0.36,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1024,Hot,JEE Lakshya,474,0.49,"Counsellor: JEE Lakshya batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1025,Hot,JEE Main 2027,213,0.4,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe JEE Main 2027 batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1026,Warm,NEET Dropper,246,0.5,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: NEET Dropper. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,1
+SYN-1027,Hot,NEET Arjuna,502,0.52,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1028,Warm,NEET Arjuna,233,0.28,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Arjuna, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1029,Warm,NEET Arjuna,230,0.2,"Counsellor: NEET Arjuna ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1030,Warm,JEE Lakshya,113,0.31,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",1
+SYN-1031,Warm,NEET Dropper,248,0.49,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe NEET Dropper batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",0
+SYN-1032,Warm,Foundation Class 10,331,0.42,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: Foundation Class 10. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,1
+SYN-1033,Warm,NEET Dropper,65,0.42,"Counsellor: NEET Dropper ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1034,Hot,NEET Arjuna,361,0.43,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1035,Hot,Foundation Class 10,509,0.49,"Counsellor: Foundation Class 10 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",0
+SYN-1036,Warm,Foundation Class 10,245,0.52,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1037,Hot,NEET Dropper,230,0.53,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe NEET Dropper batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1038,Hot,Foundation Class 10,117,0.34,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1039,Hot,JEE Lakshya,247,0.38,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1040,Warm,Foundation Class 10,194,0.24,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1041,Warm,JEE Main 2027,177,0.38,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1042,Warm,Foundation Class 10,206,0.25,"Counsellor: Foundation Class 10 ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1043,Hot,NEET Dropper,289,0.45,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1044,Hot,JEE Lakshya,338,0.6,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",0
+SYN-1045,Warm,JEE Main 2027,150,0.37,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1046,Hot,JEE Lakshya,428,0.51,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1047,Warm,NEET Dropper,102,0.28,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",1
+SYN-1048,Hot,JEE Lakshya,118,0.34,"Counsellor: JEE Lakshya ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1049,Hot,JEE Lakshya,104,0.4,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1050,Hot,NEET Dropper,71,0.22,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1051,Warm,NEET Arjuna,92,0.27,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Arjuna, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",1
+SYN-1052,Hot,NEET Arjuna,326,0.43,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1053,Warm,NEET Arjuna,352,0.46,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1054,Hot,Foundation Class 10,343,0.42,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: Foundation Class 10. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,0
+SYN-1055,Hot,JEE Lakshya,370,0.48,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,0
+SYN-1056,Hot,JEE Main 2027,433,0.38,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe JEE Main 2027 batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",0
+SYN-1057,Warm,Foundation Class 10,82,0.41,"Counsellor: Kaunsa batch dekh rahe hain? Student: Foundation Class 10, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1058,Hot,Foundation Class 10,363,0.5,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1059,Hot,JEE Lakshya,308,0.48,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",0
+SYN-1060,Warm,NEET Dropper,65,0.25,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1061,Warm,Foundation Class 10,178,0.34,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1062,Warm,NEET Dropper,227,0.33,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",1
+SYN-1063,Hot,NEET Dropper,102,0.19,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Dropper, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1064,Warm,NEET Arjuna,226,0.32,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1065,Warm,NEET Arjuna,66,0.39,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Arjuna, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1066,Warm,JEE Main 2027,197,0.29,"Counsellor: Kaunsa batch dekh rahe hain? Student: JEE Main 2027, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1067,Warm,JEE Main 2027,208,0.32,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1068,Hot,NEET Arjuna,205,0.29,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,1
+SYN-1069,Hot,NEET Arjuna,135,0.36,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Arjuna, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1070,Hot,NEET Dropper,330,0.45,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1071,Hot,Foundation Class 10,288,0.55,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1072,Hot,NEET Arjuna,315,0.58,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1073,Hot,Foundation Class 10,212,0.27,"Counsellor: Foundation Class 10 ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",1
+SYN-1074,Warm,JEE Lakshya,424,0.51,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1075,Warm,Foundation Class 10,176,0.3,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1076,Hot,NEET Arjuna,224,0.31,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1077,Warm,Foundation Class 10,174,0.21,"Counsellor: Foundation Class 10 ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1078,Hot,JEE Main 2027,377,0.46,"Counsellor: JEE Main 2027 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",0
+SYN-1079,Warm,JEE Lakshya,85,0.29,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1080,Warm,JEE Main 2027,82,0.37,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1081,Hot,JEE Main 2027,224,0.22,"Counsellor: Kaunsa batch dekh rahe hain? Student: JEE Main 2027, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",1
+SYN-1082,Warm,JEE Main 2027,130,0.36,"Counsellor: Kaunsa batch dekh rahe hain? Student: JEE Main 2027, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1083,Hot,Foundation Class 10,106,0.41,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",1
+SYN-1084,Warm,JEE Main 2027,115,0.2,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1085,Warm,NEET Dropper,517,0.57,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",0
+SYN-1086,Warm,Foundation Class 10,234,0.27,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1087,Warm,JEE Lakshya,264,0.48,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1088,Warm,NEET Arjuna,198,0.41,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1089,Warm,Foundation Class 10,216,0.24,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1090,Hot,JEE Main 2027,447,0.52,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1091,Hot,JEE Lakshya,318,0.47,"Counsellor: JEE Lakshya batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1092,Warm,JEE Lakshya,197,0.41,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",1
+SYN-1093,Warm,NEET Arjuna,230,0.35,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Arjuna, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1094,Hot,JEE Main 2027,334,0.45,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe JEE Main 2027 batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1095,Warm,NEET Arjuna,205,0.26,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1096,Hot,JEE Lakshya,308,0.46,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe JEE Lakshya batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1097,Hot,NEET Dropper,511,0.61,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1098,Warm,JEE Lakshya,157,0.22,"Counsellor: Kaunsa batch dekh rahe hain? Student: JEE Lakshya, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",1
+SYN-1099,Warm,Foundation Class 10,493,0.45,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: Foundation Class 10. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,0
+SYN-1100,Hot,NEET Arjuna,450,0.49,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: NEET Arjuna. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,1
+SYN-1101,Hot,JEE Main 2027,243,0.48,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1102,Hot,JEE Main 2027,337,0.41,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1103,Hot,Foundation Class 10,162,0.29,"Counsellor: Kaunsa batch dekh rahe hain? Student: Foundation Class 10, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1104,Warm,Foundation Class 10,80,0.33,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1105,Warm,NEET Dropper,105,0.24,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1106,Hot,NEET Dropper,450,0.45,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1107,Warm,JEE Lakshya,124,0.4,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1108,Warm,Foundation Class 10,204,0.23,"Counsellor: Kaunsa batch dekh rahe hain? Student: Foundation Class 10, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",1
+SYN-1109,Warm,JEE Lakshya,143,0.32,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1110,Hot,JEE Lakshya,416,0.61,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1111,Warm,NEET Arjuna,375,0.52,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: NEET Arjuna. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,1
+SYN-1112,Hot,NEET Dropper,237,0.38,"Counsellor: NEET Dropper ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1113,Hot,NEET Dropper,111,0.42,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1114,Warm,NEET Arjuna,150,0.26,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,1
+SYN-1115,Hot,NEET Dropper,415,0.58,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1116,Hot,NEET Arjuna,416,0.59,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",0
+SYN-1117,Warm,JEE Main 2027,113,0.3,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1118,Warm,NEET Arjuna,205,0.21,"Counsellor: NEET Arjuna ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1119,Hot,NEET Arjuna,369,0.51,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe NEET Arjuna batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1120,Hot,JEE Main 2027,270,0.54,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1121,Warm,JEE Lakshya,188,0.42,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1122,Warm,Foundation Class 10,470,0.56,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe Foundation Class 10 batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1123,Hot,JEE Main 2027,469,0.44,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1124,Hot,JEE Lakshya,179,0.31,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1125,Warm,Foundation Class 10,147,0.39,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1126,Hot,NEET Dropper,170,0.19,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Dropper, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1127,Hot,NEET Arjuna,228,0.41,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",0
+SYN-1128,Warm,JEE Lakshya,181,0.18,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,1
+SYN-1129,Hot,NEET Dropper,413,0.54,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",0
+SYN-1130,Hot,Foundation Class 10,459,0.59,"Counsellor: Foundation Class 10 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1131,Warm,JEE Main 2027,256,0.48,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1132,Warm,JEE Main 2027,233,0.46,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1133,Hot,JEE Lakshya,420,0.52,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",0
+SYN-1134,Hot,NEET Dropper,333,0.5,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1135,Warm,NEET Dropper,235,0.18,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1136,Warm,JEE Lakshya,153,0.42,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1137,Hot,NEET Arjuna,115,0.42,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1138,Hot,JEE Main 2027,361,0.39,"Counsellor: JEE Main 2027 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",0
+SYN-1139,Warm,NEET Arjuna,464,0.58,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: NEET Arjuna. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,0
+SYN-1140,Warm,NEET Dropper,113,0.33,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1141,Warm,NEET Dropper,177,0.19,"Counsellor: NEET Dropper ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1142,Hot,NEET Dropper,422,0.42,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1143,Warm,Foundation Class 10,134,0.38,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1144,Warm,NEET Arjuna,151,0.37,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1145,Warm,JEE Main 2027,413,0.61,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe JEE Main 2027 batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",0
+SYN-1146,Hot,JEE Lakshya,484,0.41,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1147,Warm,JEE Lakshya,124,0.29,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1148,Hot,Foundation Class 10,535,0.58,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe Foundation Class 10 batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",0
+SYN-1149,Warm,JEE Lakshya,74,0.25,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1150,Hot,JEE Main 2027,399,0.54,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1151,Warm,Foundation Class 10,260,0.58,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1152,Hot,JEE Lakshya,437,0.61,"Counsellor: JEE Lakshya batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",0
+SYN-1153,Warm,JEE Main 2027,230,0.27,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1154,Warm,NEET Dropper,119,0.33,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1155,Hot,JEE Main 2027,274,0.57,"Counsellor: JEE Main 2027 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1156,Warm,Foundation Class 10,329,0.46,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe Foundation Class 10 batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",1
+SYN-1157,Warm,Foundation Class 10,486,0.44,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1158,Warm,JEE Main 2027,331,0.52,"Counsellor: JEE Main 2027 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1159,Hot,JEE Lakshya,242,0.49,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1160,Warm,Foundation Class 10,222,0.19,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1161,Hot,Foundation Class 10,455,0.58,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: Foundation Class 10. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,1
+SYN-1162,Warm,JEE Main 2027,85,0.26,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,1
+SYN-1163,Hot,NEET Dropper,515,0.51,"Counsellor: NEET Dropper batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1164,Warm,Foundation Class 10,492,0.55,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1165,Warm,NEET Arjuna,181,0.28,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1166,Hot,JEE Lakshya,288,0.54,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1167,Warm,JEE Main 2027,160,0.37,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1168,Warm,Foundation Class 10,170,0.26,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1169,Hot,NEET Arjuna,218,0.25,"Counsellor: NEET Arjuna ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",1
+SYN-1170,Hot,Foundation Class 10,265,0.46,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1171,Hot,JEE Main 2027,208,0.41,"Counsellor: Kaunsa batch dekh rahe hain? Student: JEE Main 2027, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1172,Warm,Foundation Class 10,233,0.38,"Counsellor: Foundation Class 10 ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1173,Warm,NEET Dropper,389,0.38,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",0
+SYN-1174,Warm,Foundation Class 10,227,0.41,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",1
+SYN-1175,Hot,Foundation Class 10,290,0.47,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1176,Warm,Foundation Class 10,223,0.19,"Counsellor: Foundation Class 10 ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",1
+SYN-1177,Warm,NEET Arjuna,171,0.25,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1178,Hot,JEE Main 2027,513,0.5,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1179,Hot,JEE Main 2027,364,0.61,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: JEE Main 2027. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,1
+SYN-1180,Hot,JEE Lakshya,430,0.42,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1181,Warm,NEET Dropper,75,0.28,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1182,Warm,JEE Main 2027,228,0.28,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,1
+SYN-1183,Hot,JEE Main 2027,223,0.29,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1184,Hot,JEE Lakshya,511,0.48,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1185,Warm,JEE Lakshya,108,0.2,"Counsellor: Kaunsa batch dekh rahe hain? Student: JEE Lakshya, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1186,Warm,Foundation Class 10,230,0.38,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1187,Hot,NEET Dropper,248,0.42,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1188,Warm,NEET Arjuna,209,0.33,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1189,Warm,JEE Lakshya,82,0.29,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1190,Warm,JEE Lakshya,144,0.29,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",1
+SYN-1191,Warm,JEE Lakshya,88,0.33,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1192,Warm,NEET Arjuna,211,0.34,"Counsellor: NEET Arjuna ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1193,Warm,NEET Arjuna,152,0.42,"Counsellor: NEET Arjuna ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",1
+SYN-1194,Warm,NEET Dropper,478,0.51,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1195,Warm,JEE Lakshya,151,0.34,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,1
+SYN-1196,Hot,JEE Lakshya,407,0.45,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1197,Warm,Foundation Class 10,234,0.21,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1198,Hot,NEET Arjuna,402,0.53,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1199,Warm,NEET Dropper,173,0.3,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",1
+SYN-1200,Hot,JEE Lakshya,458,0.43,"Counsellor: Demo class kaisi lagi? Student: Faculty bahut acchi thi, mujhe JEE Lakshya batch join karna hai. Papa sham ko free honge, 6 baje call kijiye admission confirm karne ke liye.",0
+SYN-1201,Hot,NEET Dropper,486,0.58,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,0
+SYN-1202,Warm,JEE Main 2027,104,0.22,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1203,Warm,Foundation Class 10,76,0.28,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1204,Hot,NEET Dropper,179,0.24,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1205,Warm,NEET Arjuna,211,0.42,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Arjuna, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1206,Hot,JEE Lakshya,116,0.37,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,1
+SYN-1207,Warm,JEE Lakshya,493,0.6,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
+SYN-1208,Warm,Foundation Class 10,106,0.25,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1209,Hot,NEET Dropper,121,0.38,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",0
+SYN-1210,Hot,JEE Main 2027,330,0.47,Counsellor: Timing suitable hai? Student: Yes evening batch fits my school schedule. Ready to book seat if installment option is available. Call me before 5 PM.,1
+SYN-1211,Warm,NEET Dropper,381,0.57,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1212,Warm,JEE Lakshya,100,0.36,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1213,Hot,Foundation Class 10,320,0.58,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1214,Hot,Foundation Class 10,125,0.25,"Counsellor: Parents se baat hui? Student: Papa abhi travel kar rahe hain Monday tak. Unke aane ke baad decide karenge, abhi confirm nahi hai.",1
+SYN-1215,Warm,NEET Arjuna,192,0.32,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,1
+SYN-1216,Warm,Foundation Class 10,65,0.33,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1217,Hot,NEET Arjuna,394,0.4,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1218,Warm,Foundation Class 10,185,0.19,"Counsellor: Foundation Class 10 ke liye enquiry ki thi aapne? Student: Haan sir, abhi soch raha hoon. Demo class link bhej dijiye, dekh kar batata hoon.",0
+SYN-1219,Hot,JEE Lakshya,244,0.46,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: JEE Lakshya. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,1
+SYN-1220,Warm,JEE Main 2027,155,0.31,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1221,Hot,NEET Dropper,187,0.33,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1222,Warm,JEE Main 2027,116,0.19,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1223,Hot,JEE Main 2027,488,0.49,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1224,Warm,NEET Dropper,379,0.45,Counsellor: Kaunse exam ke liye prepare kar rahe hain? Student: NEET Dropper. Papa wants to know the fee — is EMI available? Counsellor: Haan EMI option hai. Student: Can I join a demo class this week? My number is 9876543210.,0
+SYN-1225,Hot,NEET Arjuna,163,0.26,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1226,Warm,NEET Arjuna,427,0.4,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1227,Warm,NEET Dropper,148,0.34,"Counsellor: Admission kab tak plan kar rahe hain? Student: Abhi sirf options explore kar raha hoon, papa se puchna padega. Call back next week.",0
+SYN-1228,Warm,Foundation Class 10,154,0.29,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1229,Warm,JEE Lakshya,79,0.2,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1230,Hot,JEE Lakshya,101,0.38,"Counsellor: Fee details clear hain? Student: Fee thoda zyada lag raha hai, main dusre coaching se bhi compare kar raha hoon. Next week baat karte hain.",0
+SYN-1231,Hot,NEET Arjuna,540,0.47,Counsellor: Batch start date Monday hai. Student: Mummy ne bola hai scholarship test de kar join kar sakte hain. Fee split ya EMI kitna padega? Call me back by evening.,1
+SYN-1232,Hot,Foundation Class 10,399,0.47,"Counsellor: Syllabus coverage live aur recorded dono hoga. Student: Great, my target exam year is fixed and parents are ready to enroll today. Please share payment link and EMI plan.",1
+SYN-1233,Hot,Foundation Class 10,352,0.44,"Counsellor: Foundation Class 10 batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",1
+SYN-1234,Hot,NEET Dropper,95,0.24,Counsellor: Any specific doubt about faculty? Student: Nahi bas budget aur schedule dekhna hai. I will think about it and let you know.,0
+SYN-1235,Hot,NEET Arjuna,461,0.43,"Counsellor: Any doubts on test series? Student: No doubts, comparing with local coaching but fee here is better. Can you send scholarship discount details and EMI link on student.demo@example.com?",1
+SYN-1236,Hot,JEE Main 2027,239,0.41,Counsellor: Scholarship test dena chahenge? Student: Dekhta hoon agar weekend free raha. Abhi sure nahi hoon join karne ka.,0
+SYN-1237,Hot,JEE Lakshya,105,0.35,"Counsellor: Demo class join karna chahenge? Student: Sure, link bhej do WhatsApp par, time mila toh dekh lunga. Abhi koi jaldi nahi hai.",0
+SYN-1238,Warm,NEET Dropper,116,0.37,"Counsellor: Kaunsa batch dekh rahe hain? Student: NEET Dropper, par abhi boards chal rahe hain. 10 din baad call kijiye, tab timing samajh aayega.",0
+SYN-1239,Hot,NEET Arjuna,492,0.41,"Counsellor: NEET Arjuna batch mein seats fill ho rahi hain. Student: Haan sir, father wants to pay first installment tomorrow. Please send brochure and fee receipt process.",0
+SYN-1240,Hot,JEE Main 2027,419,0.58,"Counsellor: Kya aap demo attend karenge? Student: Already watched demo, loved physics teacher. Papa said confirm batch start date and send payment link today.",1
